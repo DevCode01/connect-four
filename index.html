@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect Four</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Connect Four</h1>
+
+    <div class="game-info">
+      <div class="turn-indicator">
+        <span class="turn-label">Turn:</span>
+        <span class="turn-dot red-dot" id="turnDot"></span>
+        <span class="turn-text" id="turnText">Red</span>
+      </div>
+      <button id="resetBtn" class="reset-btn">New Game</button>
+    </div>
+
+    <div class="board-container">
+      <div class="board" id="board"></div>
+    </div>
+
+    <div class="status" id="status"></div>
+
+    <div class="controls-hint">
+      <p>Click a column to drop, or press <kbd>1</kbd>–<kbd>7</kbd></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Connect Four &mdash; vanilla JS, no dependencies</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
